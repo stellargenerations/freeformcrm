@@ -1,0 +1,21 @@
+# Secrets (Critical)
+.env
+.env.local
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*.so
+
+# Mac OS junk
+.DS_Store
+
+# Editor Settings (Optional but recommended)
+.vscode/
+.idea/
+.idx/
